@@ -16,7 +16,7 @@
   <meta property="og:description" content="Portfolio oficial de Casiana Nanitursa Nchama Nguema">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dannanydesign.com/">
-  <meta property="og:image" content="assets/logo-nany.png">
+  <meta property="og:image" content="https://dannanydesign.com/assets/dannany-logo-oficial.webp">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
@@ -329,13 +329,26 @@
     }
 
     .nav-logo img {
-      height: clamp(36px, 5vh, 55px);
-      width: auto;
+      display: block;
+      width: clamp(190px, 25vw, 330px);
+      height: auto;
+      max-height: 78px;
+      object-fit: contain;
       transition: transform 0.3s ease;
     }
 
     .nav-logo:hover img {
-      transform: scale(1.05);
+      transform: scale(1.02);
+    }
+
+    .gate-official-logo {
+      display: block;
+      width: clamp(220px, 50vw, 420px);
+      max-width: 90vw;
+      height: auto;
+      margin: 0 auto 16px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 16px rgba(212,175,55,0.2));
     }
 
     .nav-logo-text {
@@ -1458,6 +1471,11 @@
         justify-content: center;
       }
 
+      .nav-logo img {
+        width: min(78vw, 290px);
+        max-height: 78px;
+      }
+
       .nav-logo-text {
         display: none;
       }
@@ -1734,6 +1752,7 @@
   <section id="luxury-gate">
     <div class="gate-particles" id="gateParticles"></div>
     <div class="gate-content">
+      <img class="gate-official-logo" src="assets/dannany-logo-oficial.webp?v=20261128" alt="Logotipo oficial DannanyDesign" width="420" height="140" fetchpriority="high">
       <h1 class="gate-title animate__animated animate__fadeIn">NANY</h1>
       <p class="gate-subtitle">Moda con Conciencia</p>
       <p class="gate-year">2026</p>
@@ -1744,8 +1763,7 @@
   <div id="main-app" style="display: none;">
     <header id="mainHeader">
       <div class="nav-logo">
-        <img src="assets/logo-nany.png" alt="Nany Logo">
-        <span class="nav-logo-text">NANY</span>
+        <img src="assets/dannany-logo-oficial.webp?v=20261128" alt="DannanyDesign — logotipo oficial" width="330" height="110" decoding="async">
       </div>
 
       <div class="header-right">
