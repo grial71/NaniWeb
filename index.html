@@ -313,20 +313,24 @@
       position: fixed;
       top: 0;
       width: 100%;
-      height: clamp(70px, 10vh, 100px);
-      padding: 0 5%;
+      min-height: 126px;
+      height: clamp(126px, 16vh, 150px);
+      padding: 8px 4%;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 20px;
       z-index: 1000;
       background: rgba(0, 0, 0, 0.88);
       backdrop-filter: blur(20px) saturate(1.2);
       border-bottom: 1px solid var(--border-glass);
       transition: var(--transition-smooth);
+      box-sizing: border-box;
     }
 
     header.scrolled {
-      height: clamp(58px, 8vh, 78px);
+      min-height: 108px;
+      height: clamp(108px, 13vh, 130px);
       background: rgba(0, 0, 0, 0.96);
       border-bottom-color: rgba(212, 175, 55, 0.45);
     }
@@ -334,16 +338,23 @@
     .nav-logo {
       display: flex;
       align-items: center;
-      gap: 14px;
+      flex: 0 1 auto;
+      min-width: 0;
+      height: 100%;
     }
 
     .nav-logo img {
       display: block;
-      width: clamp(210px, 28vw, 380px);
-      height: auto;
-      max-height: 72px;
+      width: auto;
+      max-width: min(45vw, 455px);
+      height: min(120px, 14vh);
+      max-height: 100%;
       object-fit: contain;
+      object-position: center left;
       transition: transform 0.3s ease;
+    }
+    header.scrolled .nav-logo img {
+      height: min(98px, 11vh);
     }
 
     .nav-logo:hover img {
@@ -1473,23 +1484,30 @@
     }
 
     @media (max-width: 768px) {
-      header {
-        padding: 10px 15px;
-        gap: 10px;
+      header, header.scrolled {
+        padding: 8px 12px;
+        gap: 6px;
         height: auto;
-        min-height: 90px;
+        min-height: 124px;
         flex-wrap: wrap;
         justify-content: center;
+        align-content: center;
       }
 
       .nav-logo {
         width: 100%;
+        height: auto;
         justify-content: center;
       }
 
-      .nav-logo img {
-        width: min(78vw, 290px);
-        max-height: 78px;
+      .nav-logo img,
+      header.scrolled .nav-logo img {
+        height: auto;
+        width: min(84vw, 310px);
+        max-width: 100%;
+        max-height: 90px;
+        object-fit: contain;
+        object-position: center;
       }
 
       .nav-logo-text {
@@ -1779,7 +1797,7 @@
   <div id="main-app" style="display: none;">
     <header id="mainHeader">
       <div class="nav-logo">
-        <img src="assets/dannany-logo-oficial.svg?v=20261128-3" alt="DannanyDesign — logotipo oficial" width="380" height="66" decoding="async">
+        <img src="assets/dannany-logo-entier-header-20261128.webp?v=2" alt="DannanyDesign — logotipo completo con rostro, corona y diamantes" width="1952" height="563" decoding="async">
       </div>
 
       <div class="header-right">
