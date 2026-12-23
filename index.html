@@ -1001,6 +1001,58 @@
       line-height: 1.8;
     }
 
+    .event-feature {
+      width: min(950px, 100%);
+      margin: 0 auto 36px;
+      display: grid;
+      grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+      gap: clamp(24px, 4vw, 48px);
+      align-items: center;
+      padding: clamp(18px, 4vw, 42px);
+      border: 1px solid var(--border-glass);
+      background: radial-gradient(ellipse at 10% 12%, rgba(212,175,55,0.12), transparent 44%), #090806;
+      text-align: left;
+      scroll-margin-top: 170px;
+    }
+
+    .event-feature-media { margin: 0; min-width: 0; }
+    .event-feature-media video {
+      display: block; width: 100%; aspect-ratio: 9 / 16; height: auto;
+      max-height: 570px; object-fit: contain; background: #000;
+      border: 1px solid rgba(212,175,55,0.42); border-radius: 6px;
+    }
+    .event-feature-media figcaption {
+      margin-top: 10px; font-size: 0.72rem; color: rgba(255,255,255,0.66); line-height: 1.65;
+    }
+    .event-feature-media a { color: var(--oro-claro); }
+    .event-feature-copy h3 {
+      font-family: var(--font-display); color: var(--oro-claro);
+      font-size: clamp(1.7rem, 3.2vw, 2.55rem); line-height: 1.2; margin-bottom: 16px;
+      font-weight: 500;
+    }
+    .event-feature-copy p { color: rgba(255,255,255,0.78); line-height: 1.75; margin: 0 0 14px; }
+    .event-feature-copy .event-kicker {
+      display: inline-block; color: var(--oro-claro); font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 13px;
+    }
+    .event-feature-copy .event-details {
+      list-style: none; padding: 18px 0; margin: 18px 0;
+      border-block: 1px solid var(--border-glass);
+      display: grid; gap: 12px; color: rgba(255,255,255,0.87); line-height: 1.5;
+    }
+    .event-details li i { color: var(--oro); margin-right: 7px; }
+    .event-feature-copy .event-official-link {
+      display: inline-block; border: 1px solid var(--oro); color: var(--oro-claro);
+      text-decoration: none; padding: 12px 18px; margin-top: 8px; font-weight: 600;
+    }
+    .event-official-link:hover, .event-official-link:focus-visible { background: var(--oro); color: #000; }
+    .event-feature-copy .event-attendance-note { font-size: .79rem; color: rgba(255,255,255,0.63); }
+    @media (max-width: 700px) {
+      .event-feature { grid-template-columns: minmax(0, 1fr); gap: 20px; scroll-margin-top: 165px; }
+      .event-feature-media { max-width: 310px; width: 100%; margin: 0 auto; }
+      .event-feature-copy { grid-row: 1; }
+    }
+
     .calendar-shell {
       width: min(1180px, 100%);
       margin: 0 auto;
@@ -1938,6 +1990,35 @@
         <p>Consulta las próximas presentaciones, encuentros, exposiciones y actividades creativas de NANY.</p>
       </div>
 
+      <article class="event-feature reveal" id="navidad-barcelona-2026" aria-labelledby="navidad-event-title">
+        <figure class="event-feature-media">
+          <video id="navidadEventVideo" controls playsinline preload="none" width="540" height="960"
+                 poster="assets/eventos/navidad-barcelona-2026.webp" aria-label="Vídeo de presentación de NANY y la feria navideña de Barcelona">
+            <source src="assets/eventos/navidad-barcelona-2026.mp4" type="video/mp4">
+            <a href="assets/eventos/navidad-barcelona-2026.mp4">Ver el vídeo de Navidad de NANY</a>
+          </video>
+          <figcaption>Vídeo: DANNANY DESIGN · Música: <a href="https://www.youtube.com/watch?v=MdF1HRUV6Ak" target="_blank" rel="noopener noreferrer">MBB – Wake Up</a> ·
+            <a href="https://soundcloud.com/mbbofficial" target="_blank" rel="noopener noreferrer">MBB en SoundCloud</a> ·
+            <a href="https://www.youtube.com/c/mbbmusic" target="_blank" rel="noopener noreferrer">YouTube MBB</a> ·
+            <a href="https://www.instagram.com/mbb_music" target="_blank" rel="noopener noreferrer">Instagram MBB</a> ·
+            <a href="https://www.youtube.com/watch?v=X8J8jBvHHOQ" target="_blank" rel="noopener noreferrer">Música proporcionada por MSC</a>.</figcaption>
+        </figure>
+        <div class="event-feature-copy">
+          <span class="event-kicker" id="navidad-event-status">Navidad 2026 · Barcelona</span>
+          <h3 id="navidad-event-title">NANY en la feria de Navidad de Plaça de Catalunya</h3>
+          <p>Descubre las prendas y complementos de anillas de DANNANY DESIGN: creatividad artesanal y una nueva vida para los materiales. El vídeo también recorre otros puestos de la feria.</p>
+          <p>12.ª Fira de Consum Responsable i d’Economia Social i Solidària, organizada por el Ajuntament de Barcelona.</p>
+          <ul class="event-details">
+            <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Plaça de Catalunya, 1 · Barcelona</li>
+            <li><i class="far fa-calendar-alt" aria-hidden="true"></i> 18–30 de diciembre de 2026 · Cerrada los días 25 y 26</li>
+            <li><i class="far fa-clock" aria-hidden="true"></i> Horario general: 11:00–20:30 · 24 de diciembre: 11:00–18:00 · 18 y 21: 16:00–20:30</li>
+            <li><i class="fas fa-ticket-alt" aria-hidden="true"></i> Entrada gratuita</li>
+          </ul>
+          <p class="event-attendance-note">Fechas y horarios de la feria en general. Consulta con Nany la disponibilidad de sus creaciones y su presencia en el puesto.</p>
+          <a class="event-official-link" href="https://ajuntament.barcelona.cat/economia-social-solidaria/ca/actualitat/agenda/12a-fira-de-consum-responsable-i-d-economia-social-i-solidaria-a-la-placa-catalunya-99400469521" target="_blank" rel="noopener noreferrer">Información oficial de la feria ↗</a>
+        </div>
+      </article>
+
       <div class="calendar-shell reveal">
         <div class="calendar-card">
           <div class="calendar-toolbar">
@@ -2172,6 +2253,9 @@
         filter('bolsos');
         initScrollReveal();
         applyCursorHover();
+        if (location.hash === '#agenda' || location.hash === '#navidad-barcelona-2026') {
+          document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'start'});
+        }
       }, 1000);
     }
 
@@ -2376,6 +2460,13 @@
       return new Date(eventItem.date + 'T12:00:00');
     }
 
+    function nanyEventOccursOn(eventItem, key) {
+      if (!eventItem || !eventItem.date) return false;
+      const endDate = eventItem.endDate || eventItem.date;
+      return key >= eventItem.date && key <= endDate &&
+        !(eventItem.closedDates || []).includes(key);
+    }
+
     function changeCalendarMonth(offset) {
       calendarViewDate = new Date(
         calendarViewDate.getFullYear(),
@@ -2406,12 +2497,11 @@
       const todayKey = nanyDateKey(new Date());
       const eventsByDate = new Map();
 
-      nanyEvents().forEach((eventItem) => {
-        if (!eventItem || !eventItem.date) return;
-        const list = eventsByDate.get(eventItem.date) || [];
-        list.push(eventItem);
-        eventsByDate.set(eventItem.date, list);
-      });
+      for (let index = 0; index < cellCount; index++) {
+        const key = nanyDateKey(new Date(year, month, index - firstWeekday + 1));
+        const events = nanyEvents().filter(eventItem => nanyEventOccursOn(eventItem, key));
+        if (events.length) eventsByDate.set(key, events);
+      }
 
       monthLabel.textContent = NANY_MONTHS[month] + ' ' + year;
       grid.innerHTML = '';
@@ -2471,12 +2561,12 @@
         .sort((a, b) => a.date.localeCompare(b.date));
 
       if (filterDate) {
-        items = items.filter((eventItem) => eventItem.date === filterDate);
+        items = items.filter((eventItem) => nanyEventOccursOn(eventItem, filterDate));
         const selectedDate = new Date(filterDate + 'T12:00:00');
         title.innerHTML = '<i class="far fa-calendar-check" aria-hidden="true"></i> Eventos del ' +
           selectedDate.toLocaleDateString('es-ES', { day: 'numeric', month: 'long' });
       } else {
-        items = items.filter((eventItem) => eventItem.date >= today).slice(0, 6);
+        items = items.filter((eventItem) => (eventItem.endDate || eventItem.date) >= today).slice(0, 6);
         title.innerHTML = '<i class="far fa-calendar-check" aria-hidden="true"></i> Próximos eventos';
       }
 
@@ -2503,6 +2593,11 @@
           month: 'short',
           year: 'numeric'
         }) + (eventItem.time ? ' · ' + eventItem.time : '');
+        if (eventItem.endDate && eventItem.endDate !== eventItem.date) {
+          date.textContent = nanyEventDate(eventItem).toLocaleDateString('es-ES', {day:'numeric', month:'short'}) +
+            ' – ' + new Date(eventItem.endDate + 'T12:00:00').toLocaleDateString('es-ES', {day:'numeric', month:'short', year:'numeric'}) +
+            (eventItem.time ? ' · ' + eventItem.time : '');
+        }
         article.appendChild(date);
 
         const heading = document.createElement('h4');
@@ -2540,11 +2635,17 @@
     }
 
     const t = document.getElementById('track');
+    const navidadVideo = document.getElementById('navidadEventVideo');
+    if (navidadVideo && t) navidadVideo.addEventListener('play', () => {
+      t.pause();
+      document.getElementById('music-trigger')?.classList.remove('playing');
+    });
 
     function togglePlay() {
       const m = document.getElementById('music-trigger');
 
       if (t.paused) {
+        if (navidadVideo && !navidadVideo.paused) navidadVideo.pause();
         t.play().catch(() => {});
         m.classList.add('playing');
       } else {
@@ -2592,6 +2693,12 @@
     document.addEventListener('DOMContentLoaded', () => {
       renderNanyCalendar();
       renderNanyEventList();
+      const eventStatus = document.getElementById('navidad-event-status');
+      if (eventStatus) {
+        const dateKey = nanyDateKey(new Date());
+        if (dateKey > '2026-12-30') eventStatus.textContent = 'Archivo · Navidad 2026';
+        else if (dateKey >= '2026-12-18') eventStatus.textContent = 'Navidad 2026 · Feria en curso';
+      }
       setTimeout(hideLoader, 700);
     });
 
